@@ -1,0 +1,6 @@
+{
+  "name": "AI Calorie Tracker",
+  "description": "An advanced portable Calorie Tracker, Smart Fitness Diary, and Health Coach powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

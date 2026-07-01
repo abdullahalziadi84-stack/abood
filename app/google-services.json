@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "129834643086",
+    "project_id": "nutrifit-ai-ff6c6",
+    "storage_bucket": "nutrifit-ai-ff6c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129834643086:android:cb89bf056c0c41b37aa3df",
+        "android_client_info": {
+          "package_name": "com.aistudio.nutrifit.abkjs"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "129834643086-bsufj857njhrg91tec6egm3ta00i4ekv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.nutrifit.abkjs",
+            "certificate_hash": "24185a2d11be3b19f85c31f917f506f4242c333a"
+          }
+        },
+        {
+          "client_id": "129834643086-valamkflndgg4kpe6cltrnf02ghc7v69.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0dDlQfhqEGq35YDCkbtZW5hir5_IjLtE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "129834643086-valamkflndgg4kpe6cltrnf02ghc7v69.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

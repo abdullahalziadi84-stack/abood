@@ -1,0 +1,23 @@
+name: flutter_jordan_phone_auth
+description: "Production-ready Jordan Phone Authentication module using Firebase, Riverpod, and Clean MVVM Architecture."
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  intl_phone_field: ^3.2.0 # Standard elegant international phone input package
+  pin_code_fields: ^8.0.1  # Highly customizable PIN inputs for OTP
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  riverpod_generator: ^2.3.9
+  build_runner: ^2.4.8
